@@ -83,7 +83,7 @@ export const portfolioData = {
       category: "Frontend / Creative UX",
       description: "Portfólio interativo com estética de terminal de IDE, comandos dinâmicos, autocomplete e histórico.",
       techs: ["React", "Vite", "Vanilla CSS", "Web Audio API", "Vercel"],
-      demoUrl: "https://portfolio-acme-101a.vercel.app",
+      demoUrl: "https://rafildeportfolio.vercel.app",
       githubUrl: "https://github.com/rafaelgantunes/Portfolio",
       featured: true,
       status: "ONLINE"

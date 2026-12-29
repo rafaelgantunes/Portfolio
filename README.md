@@ -2,7 +2,7 @@
 
 Meu portfólio com cara de editor de código e terminal: dá para navegar clicando nos arquivos ou digitando comandos.
 
-**[Abrir o site](https://portfolio-acme-101a.vercel.app)**
+**[Abrir o site](https://rafildeportfolio.vercel.app)**
 
 ![Tela do portfólio](https://github.com/rafaelgantunes/rafaelgantunes/raw/main/img/portfolio.jpg)
 

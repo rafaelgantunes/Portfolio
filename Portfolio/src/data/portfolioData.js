@@ -111,17 +111,6 @@ export const portfolioData = {
       status: "ACTIVE"
     },
     {
-      id: "api-crypto-tracker",
-      title: "Real-time Crypto & Market Monitor",
-      category: "API & Data Viz",
-      description: "Aplicação que consome APIs financeiras em tempo real para monitorar tendências, cotações de criptoativos e histórico em gráficos interativos.",
-      techs: ["TypeScript", "React", "Chart.js", "REST APIs"],
-      demoUrl: "https://github.com/rafaelgantunes",
-      githubUrl: "https://github.com/rafaelgantunes",
-      featured: false,
-      status: "PROTOTYPE"
-    },
-    {
       id: "pokedex",
       title: "Pokédex",
       category: "Acadêmico / Full Stack",

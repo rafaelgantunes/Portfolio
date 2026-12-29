@@ -13,7 +13,7 @@ export default function ExperienceOutput() {
       {/* Esfera 3D de Habilidades Integrada */}
       <div className="experience-globe-card">
         <div className="output-header">
-          <span className="accent-tag">[ 3D TECH SPHERE // ECOSSISTEMA DE HABILIDADES ]</span>
+          <span className="accent-tag">{t("experience.globeTag")}</span>
           <span className="output-sub">
             {t("experience.subtitle")}
           </span>
@@ -34,6 +34,7 @@ export default function ExperienceOutput() {
           const org = trans?.org || item.org;
           const desc = trans?.description || item.description;
           const changes = trans?.changes || item.changes;
+          const skills = trans?.skills || item.skills;
 
           return (
             <div key={item.hash} className="git-commit-node">
@@ -59,12 +60,14 @@ export default function ExperienceOutput() {
                 <p className="commit-desc">{desc}</p>
 
                 <div className="commit-meta">
-                  <span className="commit-diff">
-                    <VscDiffAdded style={{ marginRight: "6px", verticalAlign: "middle" }} />
-                    {changes}
-                  </span>
+                  {changes && (
+                    <span className="commit-diff">
+                      <VscDiffAdded style={{ marginRight: "6px", verticalAlign: "middle" }} />
+                      {changes}
+                    </span>
+                  )}
                   <div className="commit-skills">
-                    {item.skills.map((s) => (
+                    {skills.map((s) => (
                       <span key={s} className="commit-skill-badge">
                         {s}
                       </span>

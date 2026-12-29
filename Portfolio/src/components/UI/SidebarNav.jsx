@@ -58,7 +58,7 @@ export default function SidebarNav({ onRunCommand, activeCommand, openTabs = [] 
       <div className="ide-sidebar-footer">
         <div className="ide-quick-socials">
           <a
-            href="https://github.com/rafaelgomes77oliveira-ux"
+            href="https://github.com/rafaelgantunes"
             target="_blank"
             rel="noopener noreferrer"
             className="ide-social-link"

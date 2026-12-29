@@ -6,6 +6,8 @@ import { useLanguage } from "../../context/LanguageContext";
 export default function ProjectsOutput() {
   const { t } = useLanguage();
   const { projects } = portfolioData;
+  const titles = t("projects.titles");
+  const categories = t("projects.categories");
 
   return (
     <div className="cmd-output cmd-projects">
@@ -22,13 +24,15 @@ export default function ProjectsOutput() {
             <div key={proj.id} className="project-card">
               <div className="project-card-header">
                 <span className="project-index">SYS_{String(idx + 1).padStart(2, "0")}</span>
-                <span className={`project-status-badge status-${proj.status.toLowerCase()}`}>
-                  ● {proj.status}
-                </span>
+                {proj.status && (
+                  <span className={`project-status-badge status-${proj.status.toLowerCase()}`}>
+                    ● {proj.status}
+                  </span>
+                )}
               </div>
 
-              <h3 className="project-title">{proj.title}</h3>
-              <span className="project-category">{proj.category}</span>
+              <h3 className="project-title">{titles[proj.id] || proj.title}</h3>
+              <span className="project-category">{categories[proj.id] || proj.category}</span>
 
               <p className="project-desc">{localizedDesc}</p>
 

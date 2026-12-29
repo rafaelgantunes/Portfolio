@@ -282,7 +282,7 @@ export default function SkillsGlobe({ skills }) {
                 }}
                 className="skills-globe__item"
                 style={{ "--skill": skill.color || "#00ff66" }}
-                href={skill.link || "https://github.com/rafaelgomes77oliveira-ux"}
+                href={skill.link || "https://github.com/rafaelgantunes"}
                 target="_blank"
                 rel="noopener noreferrer"
                 draggable={false}

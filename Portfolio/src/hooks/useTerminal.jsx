@@ -186,7 +186,7 @@ export function useTerminal({ onToggleSound } = {}) {
 
       case "repo":
       case "github":
-        window.open("https://github.com/rafaelgomes77oliveira-ux/Portfolio", "_blank");
+        window.open("https://github.com/rafaelgantunes/Portfolio", "_blank");
         textOutput = t("terminal.openGithub");
         soundManager.playSuccess();
         break;

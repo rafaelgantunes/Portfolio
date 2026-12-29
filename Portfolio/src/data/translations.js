@@ -97,7 +97,12 @@ export const translations = {
     },
     skills: {
       tag: "[ MODULE CAPABILITIES & TECH PROFILES ]",
-      subtitle: "Níveis de proficiência computados pelo sistema:",
+      subtitle: "Nível de uso de cada tecnologia:",
+      levels: {
+        projects: "Uso em projetos",
+        basic: "Conhecimento básico",
+        studying: "Estudando",
+      },
       categories: {
         frontend: "FRONTEND & UI ECOSYSTEM",
         backend: "BACKEND & RUNTIMES",
@@ -110,14 +115,15 @@ export const translations = {
       subtitle: "Histórico de commits e evolução profissional:",
       changesLabel: "ALTERAÇÕES:",
       techLabel: "STACK UTILIZADA:",
+      globeTag: "[ 3D TECH SPHERE // ECOSSISTEMA DE HABILIDADES ]",
       globeHint: "Arraste com o mouse para girar a esfera 3D de tecnologias • Clique em qualquer item para ver detalhes",
       items: [
         {
-          role: "Graduação em Engenharia de Software / Computação",
-          org: "PUC Minas / Faculdade",
-          period: "2023 - Presente",
+          role: "Graduação em Engenharia de Software",
+          org: "PUC Minas",
+          period: "2026 - Presente",
           description: "Formação superior com foco em algoritmos, arquitetura de software, engenharia de requisitos e sistemas distribuídos.",
-          changes: "+420 horas/aula, 8 projetos acadêmicos entregues",
+          skills: ["POO", "Engenharia de Software"],
         },
         {
           role: "Desenvolvedor Front-end & UI (Projetos & Prática)",
@@ -132,6 +138,7 @@ export const translations = {
           period: "2024 - 2025",
           description: "Desenvolvimento de interfaces modernas em React, consumo de APIs REST, componentização e otimização de performance para web.",
           changes: "+5 repositórios, 15 projetos entregues",
+          skills: ["React.js", "Vite", "JavaScript ES6+", "Git/GitHub", "CSS Moderno"],
         },
         {
           role: "Início da Jornada em Programação",
@@ -139,6 +146,7 @@ export const translations = {
           period: "2022 - 2023",
           description: "Fundamentos básicos de lógica de programação, versionamento com Git, HTML semântico e estilização CSS aplicada a projetos reais.",
           changes: "+50 commits iniciais",
+          skills: ["Lógica de Programação", "Git", "HTML/CSS", "JavaScript", "Pixel Art"],
         },
       ],
     },
@@ -152,7 +160,19 @@ export const translations = {
         "portfolio-terminal": "Portfólio interativo com estética de terminal de IDE, comandos dinâmicos, autocomplete e histórico.",
         "Castle-Defenders": "Jogo desenvolvido em 2 semanas com PyGame no 1° semestre da faculdade de Eng. Software. Design feito em pixel art. Menções na documentação do projeto.",
         "Conci": "Sistema em desenvolvimento na matéria de Trabalho interdisciplinar com a proposta de ser uma plataforma de conexão entre clientes e prestadores autônomos.",
-        "api-crypto-tracker": "Aplicação que consome APIs financeiras em tempo real para monitorar tendências, cotações de criptoativos e histórico em gráficos interativos.",
+        "pokedex": "Pokédex full stack feita em dupla: API REST em Spring Boot com dados no MongoDB e interface em React, com busca, filtro por tipo, cadastro de Pokémon e treinadores.",
+        "sistema-matriculas": "Sistema de matrículas de uma universidade, com login e perfis de aluno, professor e secretaria.",
+        "aluguel-carros": "Sistema web para gestão de aluguel de carros: pedidos com análise financeira, contratos e perfis de acesso.",
+      },
+      titles: {
+        "sistema-matriculas": "Sistema de Matrículas",
+        "aluguel-carros": "Aluguel de Carros",
+      },
+      categories: {
+        "Conci": "Acadêmico / Web App",
+        "pokedex": "Acadêmico / Full Stack",
+        "sistema-matriculas": "Acadêmico / Full Stack",
+        "aluguel-carros": "Acadêmico / Full Stack",
       },
     },
     contact: {
@@ -300,19 +320,24 @@ export const translations = {
       location: "Belo Horizonte, MG, Brazil",
       bio: [
         "Hello, welcome to my terminal! I am a developer dedicated to building modern, functional, and visually striking web applications.",
-        "Currently studying Software Engineering, I focus my time on software architecture, full-stack development, and user experience (UX/UI).",
+        "Currently studying Software Engineering, I dedicate my time to software development, systems architecture, and user experience (UX/UI).",
         "I have a passion for clean code, solid engineering practices, automation, and solving complex problems with elegant solutions.",
       ],
       focusTitle: "TECHNICAL GUIDELINES & FOCUS:",
       highlights: [
         "Focused on the JavaScript / TypeScript / React / Node.js ecosystem",
-        "Continuous interest in emerging technologies, cloud, and cybersecurity",
-        "Quick learner with strong collaborative and communication skills",
+        "Constant interest in new technologies, cloud, and security",
+        "Quick learner and collaborative team player",
       ],
     },
     skills: {
       tag: "[ MODULE CAPABILITIES & TECH PROFILES ]",
-      subtitle: "System computed proficiency metrics:",
+      subtitle: "Level of use of each technology:",
+      levels: {
+        projects: "Used in projects",
+        basic: "Basic knowledge",
+        studying: "Studying",
+      },
       categories: {
         frontend: "FRONTEND & UI ECOSYSTEM",
         backend: "BACKEND & RUNTIMES",
@@ -325,21 +350,22 @@ export const translations = {
       subtitle: "Commit timeline and professional journey:",
       changesLabel: "CHANGES:",
       techLabel: "TECH STACK:",
+      globeTag: "[ 3D TECH SPHERE // SKILLS ECOSYSTEM ]",
       globeHint: "Drag with your mouse to rotate the 3D tech sphere • Click any item to view details",
       items: [
         {
-          role: "B.S. in Software Engineering / Computer Science",
-          org: "PUC Minas / University",
-          period: "2023 - Present",
+          role: "Bachelor's Degree in Software Engineering",
+          org: "PUC Minas",
+          period: "2026 - Present",
           description: "Higher education focusing on algorithms, software architecture, requirements engineering, and distributed systems.",
-          changes: "+420 lecture hours, 8 academic projects delivered",
+          skills: ["OOP", "Software Engineering"],
         },
         {
           role: "Front-end & UI Developer (Projects & Practice)",
           org: "Zion Entertainment School",
           period: "2023 - 2025",
           description: "Development of modern interfaces in React, REST API integrations, component architecture, and web performance optimization.",
-          changes: "+50 design & UI deliveries",
+          changes: "+50 works delivered",
         },
         {
           role: "Front-end & UI Developer (Projects & Practice)",
@@ -347,6 +373,7 @@ export const translations = {
           period: "2024 - 2025",
           description: "Development of modern interfaces in React, REST API integrations, component architecture, and web performance optimization.",
           changes: "+5 repositories, 15 projects delivered",
+          skills: ["React.js", "Vite", "JavaScript ES6+", "Git/GitHub", "Modern CSS"],
         },
         {
           role: "Beginning of Programming Journey",
@@ -354,20 +381,33 @@ export const translations = {
           period: "2022 - 2023",
           description: "Fundamentals of programming logic, Git version control, semantic HTML, and modern CSS applied to real projects.",
           changes: "+50 initial commits",
+          skills: ["Programming Logic", "Git", "HTML/CSS", "JavaScript", "Pixel Art"],
         },
       ],
     },
     projects: {
       tag: "[ REPOSITORY INDEX & SHOWCASE ]",
-      subtitle: "Featured applications & repositories:",
+      subtitle: "Developed projects and active applications:",
       visitDemo: "Live Demo",
       sourceCode: "Source Code",
       featuredBadge: "FEATURED",
       descriptions: {
         "portfolio-terminal": "Interactive portfolio featuring an IDE terminal aesthetic, dynamic command parser, autocomplete, and history.",
-        "Castle-Defenders": "Game developed in 2 weeks with PyGame during the 1st semester of Software Engineering. Pixel art design and complete documentation.",
-        "Conci": "Interdisciplinary project: a web platform connecting clients with independent service providers and freelancers.",
-        "api-crypto-tracker": "Real-time financial API dashboard monitoring market trends, crypto asset pricing, and interactive historical charts.",
+        "Castle-Defenders": "Game developed in 2 weeks with PyGame during the 1st semester of Software Engineering. Pixel art design. Credits in the project documentation.",
+        "Conci": "System under development for the Interdisciplinary Project course, designed as a platform connecting clients with independent service providers.",
+        "pokedex": "Full stack Pokédex built in a pair: Spring Boot REST API with data in MongoDB and a React interface, with search, type filter, and Pokémon and trainer registration.",
+        "sistema-matriculas": "University enrollment system with login and student, professor, and registrar's office profiles.",
+        "aluguel-carros": "Web system for managing car rentals: orders with financial analysis, contracts, and access profiles.",
+      },
+      titles: {
+        "sistema-matriculas": "Enrollment System",
+        "aluguel-carros": "Car Rental",
+      },
+      categories: {
+        "Conci": "Academic / Web App",
+        "pokedex": "Academic / Full Stack",
+        "sistema-matriculas": "Academic / Full Stack",
+        "aluguel-carros": "Academic / Full Stack",
       },
     },
     contact: {

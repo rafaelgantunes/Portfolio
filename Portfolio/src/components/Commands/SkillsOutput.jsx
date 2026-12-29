@@ -5,21 +5,13 @@ export default function SkillsOutput() {
   const { t } = useLanguage();
   const { skills } = portfolioData;
 
-  const renderProgressBar = (level) => {
-    const totalBlocks = 15;
-    const filledBlocks = Math.round((level / 100) * totalBlocks);
-    const emptyBlocks = totalBlocks - filledBlocks;
-    const bar = "█".repeat(filledBlocks) + "░".repeat(emptyBlocks);
-    return `[${bar}] ${level}%`;
-  };
-
   const renderSkillIcon = (icon, color) => {
     if (!icon) return null;
     if (typeof icon === "function") {
       const IconComp = icon;
       return <IconComp style={{ color: color || "inherit" }} aria-hidden="true" />;
     }
-    if (typeof icon === "string" && (icon.includes(".png") || icon.includes(".svg") || icon.startsWith("/"))) {
+    if (typeof icon === "string" && (icon.includes(".png") || icon.includes(".svg") || icon.startsWith("/") || icon.startsWith("data:"))) {
       return (
         <img
           src={icon}
@@ -63,9 +55,9 @@ export default function SkillsOutput() {
                       <span className="skill-icon">{renderSkillIcon(skill.icon, skill.color)}</span>
                       <span className="skill-name">{skill.name}</span>
                     </div>
-                    <div className="skill-progress-wrap">
-                      <span className="skill-ascii-bar">{renderProgressBar(skill.level)}</span>
-                    </div>
+                    <span className={`skill-level skill-level-${skill.level}`}>
+                      {t(`skills.levels.${skill.level}`)}
+                    </span>
                   </div>
                 ))}
               </div>

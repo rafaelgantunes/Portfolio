@@ -10,9 +10,11 @@ import {
   SiGodotengine,
   SiGithub,
   SiVercel,
-  SiLinux,
   SiFigma,
   SiUnity,
+  SiSpringboot,
+  SiMongodb,
+  SiPostgresql,
 } from "react-icons/si";
 import { FaJava, FaLinkedin, FaWhatsapp, FaEnvelope } from "react-icons/fa";
 import { DiPhotoshop } from "react-icons/di";
@@ -41,32 +43,36 @@ export const portfolioData = {
     ]
   },
 
+  // level: "projects" | "basic" | "studying" (textos em translations.js > skills.levels)
   skills: {
     frontend: [
-      { name: "React.js", level: 90, icon: SiReact, color: "#61DAFB" },
-      { name: "JavaScript (ES6+)", level: 92, icon: SiJavascript, color: "#F7DF1E" },
-      { name: "TypeScript", level: 80, icon: SiTypescript, color: "#3178C6" },
-      { name: "HTML5 / Semantic Web", level: 95, icon: SiHtml5, color: "#E34F26" },
-      { name: "CSS3 / Modern CSS / Tailwind", level: 88, icon: SiCss, color: "#3C99DC" },
-      { name: "Vite / Next.js", level: 85, icon: SiVite, color: "#646CFF" }
+      { name: "React.js", level: "projects", icon: SiReact, color: "#61DAFB" },
+      { name: "JavaScript (ES6+)", level: "projects", icon: SiJavascript, color: "#F7DF1E" },
+      { name: "TypeScript", level: "projects", icon: SiTypescript, color: "#3178C6" },
+      { name: "HTML5 / Semantic Web", level: "projects", icon: SiHtml5, color: "#E34F26" },
+      { name: "CSS3 / Modern CSS / Tailwind", level: "projects", icon: SiCss, color: "#3C99DC" },
+      { name: "Vite / Next.js", level: "projects", icon: SiVite, color: "#646CFF" }
     ],
     backend: [
-      { name: "Node.js", level: 82, icon: SiNodedotjs, color: "#68A063" },
-      { name: "Java", level: 80, icon: FaJava, color: "#ED8B00" },
-      { name: "RESTful APIs", level: 88, icon: VscPlug, color: "#FF79C6" },
-      { name: "Python", level: 75, icon: SiPython, color: "#3776AB" },
-      { name: "GdScript", level: 82, icon: SiGodotengine, color: "#478CBF" }
+      { name: "Node.js", level: "projects", icon: SiNodedotjs, color: "#68A063" },
+      { name: "Java", level: "projects", icon: FaJava, color: "#ED8B00" },
+      { name: "Spring Boot", level: "projects", icon: SiSpringboot, color: "#6DB33F" },
+      { name: "RESTful APIs", level: "projects", icon: VscPlug, color: "#FF79C6" },
+      { name: "Python", level: "projects", icon: SiPython, color: "#3776AB" },
+      { name: "GdScript", level: "projects", icon: SiGodotengine, color: "#478CBF" }
     ],
     database: [
-      { name: "JSONServer", level: 75, icon: VscDatabase, color: "#00D8FF" }
+      { name: "MongoDB", level: "projects", icon: SiMongodb, color: "#47A248" },
+      { name: "PostgreSQL", level: "projects", icon: SiPostgresql, color: "#6B8FE8" },
+      { name: "JSONServer", level: "projects", icon: VscDatabase, color: "#00D8FF" }
     ],
     tools: [
-      { name: "Git & GitHub", level: 90, icon: SiGithub, color: "#F05032" },
-      { name: "Vercel / Cloud Deploy", level: 85, icon: SiVercel, color: "#FFFFFF" },
-      { name: "Figma (UI/UX)", level: 82, icon: SiFigma, color: "#F24E1E" },
-      { name: "Unity", level: 82, icon: SiUnity, color: "#FFFFFF" },
-      { name: "Aseprite", level: 75, icon: asepriteLogo, color: "#7D5FFF" },
-      { name: "Photoshop", level: 75, icon: DiPhotoshop, color: "#31A8FF" }
+      { name: "Git & GitHub", level: "projects", icon: SiGithub, color: "#F05032" },
+      { name: "Vercel / Cloud Deploy", level: "projects", icon: SiVercel, color: "#FFFFFF" },
+      { name: "Figma (UI/UX)", level: "projects", icon: SiFigma, color: "#F24E1E" },
+      { name: "Unity", level: "studying", icon: SiUnity, color: "#FFFFFF" },
+      { name: "Aseprite", level: "projects", icon: asepriteLogo, color: "#7D5FFF" },
+      { name: "Photoshop", level: "projects", icon: DiPhotoshop, color: "#31A8FF" }
     ]
   },
 
@@ -77,19 +83,19 @@ export const portfolioData = {
       category: "Frontend / Creative UX",
       description: "Portfólio interativo com estética de terminal de IDE, comandos dinâmicos, autocomplete e histórico.",
       techs: ["React", "Vite", "Vanilla CSS", "Web Audio API", "Vercel"],
-      demoUrl: "https://seu-portfolio.vercel.app",
-      githubUrl: "https://github.com/rafaelgomes77oliveira-ux/Portfolio",
+      demoUrl: "https://rafildeportfolio.vercel.app",
+      githubUrl: "https://github.com/rafaelgantunes/Portfolio",
       featured: true,
       status: "ONLINE"
     },
     {
       id: "Castle-Defenders",
-      title: "Castle Denfenders Pygame",
+      title: "Castle Defenders Pygame",
       category: "Pixel-Art / Pygame",
       description: "Jogo desenvolvido em 2 semanas com PyGame no 1° semestre da faculdade de Eng. Software. Design feito em pixel art. Menções na documentação do projeto.",
       techs: ["PyGame","Python","Aseprite","Pixel art"],
-      demoUrl: "https://github.com/rafaelgomes77oliveira-ux/Pygame-Castle-Defenders",
-      githubUrl: "https://github.com/rafaelgomes77oliveira-ux/Pygame-Castle-Defenders",
+      demoUrl: "https://github.com/rafaelgantunes/Pygame-Castle-Defenders",
+      githubUrl: "https://github.com/rafaelgantunes/Pygame-Castle-Defenders",
       featured: true,
       status: "COMPLETED"
     },
@@ -99,29 +105,45 @@ export const portfolioData = {
       category: "Acadêmico / Web App",
       description: "Sistema em desenvolvimento na matéria de Trabalho interdisciplinar com a proposta de ser uma plataforma de conexão entre clientes e prestadores autônomos",
       techs: ["JavaScript", "React", "CSS Modules", "MongoDB", "Vite", "SpringBoot"],
-      demoUrl: "https://github.com/rafaelgomes77oliveira-ux",
+      demoUrl: "https://github.com/rafaelgantunes",
       githubUrl: "https://github.com/ICEI-PUC-Minas-PPLES-TI/plf-es-2026-2-ti2-7600100-Conci",
       featured: false,
       status: "ACTIVE"
     },
     {
-      id: "api-crypto-tracker",
-      title: "Real-time Crypto & Market Monitor",
-      category: "API & Data Viz",
-      description: "Aplicação que consome APIs financeiras em tempo real para monitorar tendências, cotações de criptoativos e histórico em gráficos interativos.",
-      techs: ["TypeScript", "React", "Chart.js", "REST APIs"],
-      demoUrl: "https://github.com/rafaelgomes77oliveira-ux",
-      githubUrl: "https://github.com/rafaelgomes77oliveira-ux",
-      featured: false,
-      status: "PROTOTYPE"
+      id: "pokedex",
+      title: "Pokédex",
+      category: "Acadêmico / Full Stack",
+      description: "Pokédex full stack feita em dupla: API REST em Spring Boot com dados no MongoDB e interface em React, com busca, filtro por tipo, cadastro de Pokémon e treinadores.",
+      techs: ["Spring Boot", "React", "MongoDB"],
+      githubUrl: "https://github.com/Gentil-sudo/pokedex-spring-boot",
+      featured: false
+    },
+    {
+      id: "sistema-matriculas",
+      title: "Sistema de Matrículas",
+      category: "Acadêmico / Full Stack",
+      description: "Sistema de matrículas de uma universidade, com login e perfis de aluno, professor e secretaria.",
+      techs: ["Spring Boot", "React", "MongoDB"],
+      githubUrl: "https://github.com/rafaelgantunes/Sistema_de_matriculas",
+      featured: false
+    },
+    {
+      id: "aluguel-carros",
+      title: "Aluguel de Carros",
+      category: "Acadêmico / Full Stack",
+      description: "Sistema web para gestão de aluguel de carros: pedidos com análise financeira, contratos e perfis de acesso.",
+      techs: ["Spring Boot", "React", "PostgreSQL"],
+      githubUrl: "https://github.com/rafaelgantunes/Crud-Aluguel-de-Carros",
+      featured: false
     }
   ],
 
   contacts: [
     {
       name: "GitHub",
-      display: "github.com/rafaelgomes77oliveira-ux",
-      url: "https://github.com/rafaelgomes77oliveira-ux",
+      display: "github.com/rafaelgantunes",
+      url: "https://github.com/rafaelgantunes",
       cmd: "open github",
       icon: SiGithub,
       color: "#FFFFFF"
@@ -144,8 +166,8 @@ export const portfolioData = {
     },
     {
       name: "WhatsApp",
-      display: "+55 (21) 9673-2729",
-      url: "https://wa.me/552196732729",
+      display: "+55 (21) 99673-2729",
+      url: "https://wa.me/5521996732729",
       cmd: "open whatsapp",
       icon: FaWhatsapp,
       color: "#25D366"
@@ -157,11 +179,10 @@ export const portfolioData = {
       hash: "8a4c12e",
       branch: "HEAD -> main",
       tag: "v2.0.0",
-      role: "Graduação em Tecnologia / Ciência da Computação",
-      org: "Faculdade",
-      period: "2023 - Presente",
+      role: "Graduação em Engenharia de Software",
+      org: "PUC Minas",
+      period: "2026 - Presente",
       description: "Formação superior com foco em algoritmos, arquitetura de software, engenharia de requisitos e sistemas distribuídos.",
-      changes: "+420 horas/aula, 8 projetos acadêmicos entregues",
       skills: ["POO", "Engenharia de Software"]
     },
     {
